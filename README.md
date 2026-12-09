@@ -9,3 +9,4 @@ To display the name and outcome of each test, run `python3 -m unittest -v`.
 The example uses the Python standard library.
 
 See [Temperature conversion](docs/temperature.md) for the reference values.
+The conversion example is implemented in `temperature.py`.
