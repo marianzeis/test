@@ -1,2 +1,2 @@
 # Isolated sample for a Dependabot-authored review test.
-packaging==24.2
+packaging==26.4
